@@ -45,6 +45,9 @@ Here's how I set up my environment on MacOS. Based on steps outlined in the [Lea
     - ctrl+c to quit
 
 ### py4web: testing locally
+- If you haven't already, run:
+  > `py4web run apps`
+
 - Go to `localhost:8000/_dashboard`
   - Enter your password from the `py4web set_password` step earlier
   - yay!
