@@ -11,12 +11,16 @@ Here's how I set up my environment on MacOS. Based on steps outlined in the [Lea
 
 ### Anaconda: set up an environment
 - In terminal:
-  - `conda create --name cse115a python=3.8` - create an environment named cse115a with python 3.8
-  - `conda activate cse115a` - activate the environment
+  - `conda create --name cse115a python=3.8` 
+    - create an environment named cse115a with python 3.8
+  - `conda activate cse115a` 
+    - activate the environment
 
 ## py4web
 
 ### py4web: install
 - In terminal (and *in your Anaconda environment*:)
-  - `pip install py4web` - install py4web via pip
-  - `which py4web` - verifies that py4web is installed & accessible on the env's PATH
+  - `pip install py4web` 
+    - install py4web via pip
+  - `which py4web` 
+    - verifies that py4web is installed & accessible on the env's PATH
