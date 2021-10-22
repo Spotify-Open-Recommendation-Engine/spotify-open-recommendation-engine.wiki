@@ -51,3 +51,6 @@ Here's how I set up my environment on MacOS. Based on steps outlined in the [Lea
 - Go to `http://localhost:8000/_dashboard`
   - Enter your password from the `py4web set_password` step earlier
   - yay!
+
+- To exit a venv:
+  > `conda deactivate`
