@@ -20,7 +20,7 @@
         ```
         { "tracks":
           {
-            "items": [
+              "items": [
               {...}
             ]
           }
@@ -30,6 +30,12 @@
   - Example:
     - `search(q, limit=10, offset=0, type='track', market=None)`
 
+## Example Flow
+- Every time the user modifies the search string (in the search bar), make a call to `search()`. 
+- With each call to `search()`, pass in:
+  - the query string (text entered in the search bar)
+  - the constant result limit (like 5)
+- Display the fetched results under the search bar
 
 ## Sources
 - Spotipy - [`search()`](https://spotipy.readthedocs.io/en/2.19.0/#spotipy.client.Spotify.search)
