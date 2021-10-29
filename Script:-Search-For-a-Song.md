@@ -8,14 +8,25 @@
   - Spotipy has [a function](https://spotipy.readthedocs.io/en/2.19.0/#spotipy.client.Spotify.search) (`search()`) that hits this endpoint.
 - Spotipy's `search()` function:
   - Input: 
-    - **q** (required): the search query, like `q=Muse` or `q=roadhouse%20blues`
+    - **q (REQUIRED)**: the search query, like `q=Radiohead` or `q=roadhouse%20blues`
     - **limit**: the number of items to return (1-50, default: 10)
     - **offset**: the index of the first item to return
-    - **type** (required): types of items to return (`artist`, `album`, `track` etc)
+    - **type** (REQUIRED)**: types of items to return (`artist`, `album`, `track` etc - or multiple types, like `artist,album,track`)
     - **market**: country code, or the string `from_token`
   - Output: 
     - a big giant JSON object - with a nested JSON object for each type of item requested
       - inside each nested object (per item type), there's an array of `items` containing the requested content
+    - ex: 
+        ```
+        { "tracks":
+          {
+            "items": [
+              {...}
+            ]
+          }
+        }
+        ```
+  
   - Example:
     - `search(q, limit=10, offset=0, type='track', market=None)`
 
