@@ -40,7 +40,9 @@
   - FE: use the returned info from BE to visually render the results on the page
 
 ## TODO
-[ ] blah
+- [ ] make file for script
+- [ ] in file, create a function that calls Spotipy's `search()`, using the auth token from session
+- [ ] bonus: make a unit test file to test this script (provide inputs, assert expected outputs)
 
 ## Sources
 - Spotipy - [`search()`](https://spotipy.readthedocs.io/en/2.19.0/#spotipy.client.Spotify.search)
