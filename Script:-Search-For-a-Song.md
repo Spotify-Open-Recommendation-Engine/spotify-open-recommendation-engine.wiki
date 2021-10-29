@@ -30,12 +30,17 @@
   - Example:
     - `search(q, limit=10, offset=0, type='track', market=None)`
 
-## Example Flow
-- Every time the user modifies the search string (in the search bar), make a call to `search()`. 
+## Proposed Flow
+- Every time the user modifies the search string (FE - in the search bar), make a call to `search()` (BE). 
 - With each call to `search()`, pass in:
-  - the query string (text entered in the search bar)
+  - the query string (from FE - text entered in the search bar)
   - the constant result limit (like 5)
 - Display the fetched results under the search bar
+  - BE: return an array of results or whatever
+  - FE: use the returned info from BE to visually render the results on the page
+
+## TODO
+[ ] blah
 
 ## Sources
 - Spotipy - [`search()`](https://spotipy.readthedocs.io/en/2.19.0/#spotipy.client.Spotify.search)
