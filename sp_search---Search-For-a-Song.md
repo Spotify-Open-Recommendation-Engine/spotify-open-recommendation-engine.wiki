@@ -7,18 +7,21 @@ We have 1 endpoint and 2 functions related to searching for a song (via Spotify'
 - Given a search query, search Spotify for relevant objects and return 10 tracks.
 - **Input**: a query parameter, `q`. Represents the user's search term. (Most likely a song name, but it doesn't have to be.)
   - example: `/sp_search?q=Never+Gonna+Give+You+Up`
-- **Output**: a list of 10 JSON objects. Each one contains `track_id`, `track_name`, `artist`, and `album` - parsed from the raw Spotify response.
-  - example: ```[
-    {"track_id": "4cOdK2wGLETKBW3PvgPWqT", "track_name": "Never Gonna Give You Up", "track_artist": "Rick Astley", "track_album": "Whenever You Need Somebody"}, 
-    {"track_id": "1oQCO7vLjHfOiSW10Luahl", "track_name": "Never Gonna Give You Up", "track_artist": "Rick Astley", "track_album": "Football Songs"}, 
-    {"track_id": "4qjqO5m5e5vebk9upd7xUU", "track_name": "Never Gonna Give You Up", "track_artist": "The Black Keys", "track_album": "Brothers"}, 
-    {"track_id": "2N2s2s2w0jmSIPNZcm8Jnr", "track_name": "Hooked", "track_artist": "Why Don't We", "track_album": "8 Letters"}, 
-    {"track_id": "4FFsEzul2cilyNLMctY2sP", "track_name": "Never Gonna Give You Up", "track_artist": "Rick Astley", "track_album": "The Best of Me"}, 
-    {"track_id": "4dJYjR2lM6SmYfLw2mnHvb", "track_name": "Never Gonna Give You Up", "track_artist": "RadioClub", "track_album": "Never Gonna Give You Up"}, 
-    {"track_id": "1pRShUtGOG6ZP5fsnw9G4h", "track_name": "This Is Real (ft. Ella Henderson)", "track_artist": "Jax Jones", "track_album": "Snacks (Supersize)"}, 
-    {"track_id": "1xd9f17sbQtux9ibEOAR7Y", "track_name": "Never Gonna Give You Up", "track_artist": "Rick Astley", "track_album": "80s Dance"}, 
-    {"track_id": "4TijaNZQchZj9E86WK5jSH", "track_name": "Never Gonna Give You Up (feat. Simply Three)", "track_artist": "Vitamin String Quartet", "track_album": "Our Flashback Wedding"}, 
-    {"track_id": "0OBIHrjv88N4SEtf2INos5", "track_name": "Heavy", "track_artist": "POWERS", "track_album": "Heavy"}]
+- **Output**: a list of <= 10 JSON objects. Each one contains `track_id`, `track_name`, `artist`, and `album` - parsed from the raw Spotify response.
+  - example: 
+    ```
+    [
+      {"track_id": "4cOdK2wGLETKBW3PvgPWqT", "track_name": "Never Gonna Give You Up", "track_artist": "Rick Astley", "track_album": "Whenever You Need Somebody"}, 
+      {"track_id": "1oQCO7vLjHfOiSW10Luahl", "track_name": "Never Gonna Give You Up", "track_artist": "Rick Astley", "track_album": "Football Songs"}, 
+      {"track_id": "4qjqO5m5e5vebk9upd7xUU", "track_name": "Never Gonna Give You Up", "track_artist": "The Black Keys", "track_album": "Brothers"}, 
+      {"track_id": "2N2s2s2w0jmSIPNZcm8Jnr", "track_name": "Hooked", "track_artist": "Why Don't We", "track_album": "8 Letters"}, 
+      {"track_id": "4FFsEzul2cilyNLMctY2sP", "track_name": "Never Gonna Give You Up", "track_artist": "Rick Astley", "track_album": "The Best of Me"}, 
+      {"track_id": "4dJYjR2lM6SmYfLw2mnHvb", "track_name": "Never Gonna Give You Up", "track_artist": "RadioClub", "track_album": "Never Gonna Give You Up"}, 
+      {"track_id": "1pRShUtGOG6ZP5fsnw9G4h", "track_name": "This Is Real (ft. Ella Henderson)", "track_artist": "Jax Jones", "track_album": "Snacks (Supersize)"}, 
+      {"track_id": "1xd9f17sbQtux9ibEOAR7Y", "track_name": "Never Gonna Give You Up", "track_artist": "Rick Astley", "track_album": "80s Dance"}, 
+      {"track_id": "4TijaNZQchZj9E86WK5jSH", "track_name": "Never Gonna Give You Up (feat. Simply Three)", "track_artist": "Vitamin String Quartet", "track_album": "Our Flashback Wedding"}, 
+      {"track_id": "0OBIHrjv88N4SEtf2INos5", "track_name": "Heavy", "track_artist": "POWERS", "track_album": "Heavy"}
+    ]
     ```
 
 
