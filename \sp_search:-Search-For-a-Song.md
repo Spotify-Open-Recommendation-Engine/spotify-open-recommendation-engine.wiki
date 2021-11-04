@@ -1,4 +1,4 @@
-We have 1 endpoint and 2 functions related to searching for a song (via Spotify's API).
+We have **1 endpoint** and **2 functions** related to searching Spotify for a song (via Spotify's API).
 
 ## Endpoint: `/sp_search`
 *Located in `controllers.py`.*
