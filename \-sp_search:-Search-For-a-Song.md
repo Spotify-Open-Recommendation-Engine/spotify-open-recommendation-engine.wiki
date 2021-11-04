@@ -1,10 +1,10 @@
 We have 1 endpoint and 2 functions related to searching for a song (via Spotify's API).
 
 ## Endpoint: `/sp_search`
-- Located in `controllers.py`
+*Located in `controllers.py`.*
 
 ### Interacting with `/sp_search`
-- Given a search query, search Spotify for relevant objects and return 10 tracks.
+*Given a search query, search Spotify for relevant objects and return (up to) 10 tracks.*
 - **Input**: a query parameter, `q`. Represents the user's search term. (Most likely a song name, but it doesn't have to be.)
   - example: `/sp_search?q=Never+Gonna+Give+You+Up`
 - **Output**: a list of <= 10 JSON objects. Each one contains `track_id`, `track_name`, `artist`, and `album` - parsed from the raw Spotify response.
