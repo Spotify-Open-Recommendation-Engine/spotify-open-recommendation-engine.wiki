@@ -45,12 +45,12 @@ We have 1 endpoint and 2 functions related to searching for a song (via Spotify'
 ---
 ## Old notes:
 
-## What/Why
+### What/Why
 - Our web app will include a search bar where users can search for a Spotify track & use it to seed the Recommendation Engine.
 - As the user types into the search bar, it would be nice to show 5(+) possible matches for them to choose from.
   - This would be nicer than making the user type in the *entire* search term & hitting "enter" before they can see any results.
 
-## How
+### How
 - Spotify has an [API endpoint](https://developer.spotify.com/documentation/web-api/reference/#/operations/search) (GET @ `/search`) that handles searching.
   - Spotipy has [a function](https://spotipy.readthedocs.io/en/2.19.0/#spotipy.client.Spotify.search) (`search()`) that hits this endpoint.
 - Spotipy's `search()` function:
@@ -77,7 +77,7 @@ We have 1 endpoint and 2 functions related to searching for a song (via Spotify'
   - Example:
     - `search(q, limit=10, offset=0, type='track', market=None)`
 
-## Proposed Flow
+### Proposed Flow
 - Every time the user modifies the search string (FE - in the search bar), make a call to `search()` (BE). 
 - With each call to `search()`, pass in:
   - the query string (from FE - text entered in the search bar)
@@ -86,9 +86,9 @@ We have 1 endpoint and 2 functions related to searching for a song (via Spotify'
   - BE: return an array of results or whatever
   - FE: use the returned info from BE to visually render the results on the page
 
-## TODO
-- [ ] make file for script
-- [ ] in file, create a function that calls Spotipy's `search()`, using the auth token from session
+### TODO
+- [x] make file for script
+- [x] in file, create a function that calls Spotipy's `search()`, using the auth token from session
 - [ ] bonus: make a unit test file to test this script (provide inputs, assert expected outputs)
 
 ## Sources
