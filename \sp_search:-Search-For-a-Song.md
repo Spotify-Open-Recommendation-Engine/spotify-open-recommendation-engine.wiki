@@ -5,9 +5,11 @@ We have 1 endpoint and 2 functions related to searching for a song (via Spotify'
 
 ### Interacting with `/sp_search`
 *Given a search query, search Spotify for relevant objects and return (up to) 10 tracks.*
-- **Input**: a query parameter, `q`. Represents the user's search term. (Most likely a song name, but it doesn't have to be.)
+- **Input**: 
+  - A query parameter, `q`. Represents the user's search term. (Most likely a song name, but it doesn't have to be.)
   - example: `/sp_search?q=Never+Gonna+Give+You+Up`
-- **Output**: a list of <= 10 JSON objects. Each one contains `track_id`, `track_name`, `artist`, and `album` - parsed from the raw Spotify response.
+- **Output**: 
+  - A list of <= 10 JSON objects. Each one contains `track_id`, `track_name`, `artist`, and `album` - parsed from the raw Spotify response.
   - example: 
     ```
     [
@@ -24,12 +26,24 @@ We have 1 endpoint and 2 functions related to searching for a song (via Spotify'
     ]
     ```
 
+## Function: `search()`
+*Located in `controllers.py`.*
 
+### Interacting with `search()`
+- This is the function called when the endpoint (`/sp_search`) is hit. If you hit the endpoint, you're running this function.
+- This function includes error handling for null/weird/bad query parameters, delegating a call to `search_for()`, and responding to the client appropriately.
+
+## Function: `search_for()`
+*Located in `/scripts/search.py`.*
+
+### Interacting with `search_for()`
+- This function is called by `search()`, inside `controllers.py` - when the endpoint (`/sp_search`) is hit. If you're running `search()`, you're using `search_for()`.
+- This is where Spotify/Spotipy API call happens. The raw response is passed back to the calling function (`search()`) and dealt with there.
 
 
 
 ---
-Old notes:
+## Old notes:
 
 ## What/Why
 - Our web app will include a search bar where users can search for a Spotify track & use it to seed the Recommendation Engine.
