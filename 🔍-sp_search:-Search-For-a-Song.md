@@ -6,7 +6,7 @@ We have **1 endpoint** and **2 functions** related to searching Spotify for a so
 ### Interacting with `/sp_search`
 *Given a search query, search Spotify for relevant objects and return (up to) 10 tracks.*
 - **Input**: 
-  - A query parameter, `q`. Represents the user's search term. (Most likely a song name, but it doesn't have to be.)
+  - A query parameter, `q`. Represents the user's search string. (Most likely a song name, but it doesn't have to be.)
   - example: `/sp_search?q=Never+Gonna+Give+You+Up`
 - **Output**: 
   - A list of <= 10 JSON objects. Each one contains `track_id`, `track_name`, `artist`, and `album` - parsed from the raw Spotify response.
