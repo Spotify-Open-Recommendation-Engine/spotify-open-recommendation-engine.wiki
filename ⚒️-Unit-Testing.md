@@ -3,6 +3,10 @@ We're planning to use Python's [built-in unit testing framework](https://docs.py
 We want to:
 - Write unit tests for each of our new scripts.
   - We do *not* need to test Spotipy's functions! We assume they will work as advertised. 
+  - Our scripts are like wrappers for Spotipy's functions. We *will* test these, because they are new.
+
+What do we want to test?
+- We want to ensure that our scripts return appropriate responses (in acceptable/expected formats) and handle errors properly.
 
 
 ---
