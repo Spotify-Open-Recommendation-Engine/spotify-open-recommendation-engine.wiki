@@ -6,7 +6,7 @@ We want to:
   - Our scripts are like wrappers for Spotipy's functions. We *will* test these, because they are new.
 
 What do we want to test?
-- We want to ensure that our scripts return appropriate responses (in acceptable/expected formats) and handle errors properly.
+- We want to ensure that our scripts return appropriate responses (in acceptable/expected formats) and handle input errors properly.
 
 
 ---
