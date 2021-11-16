@@ -12,7 +12,8 @@ What do we want to test?
 ---
 Scratchpad / reading list
 - https://stackoverflow.com/questions/9559963/unit-testing-a-python-app-that-uses-the-requests-library
+- https://pypi.org/project/httmock/
 
 CI
 - https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-nodejs-or-python?langId=py 
-- - https://stackoverflow.com/questions/58139406/only-run-job-on-specific-branch-with-github-actions
+- https://stackoverflow.com/questions/58139406/only-run-job-on-specific-branch-with-github-actions
