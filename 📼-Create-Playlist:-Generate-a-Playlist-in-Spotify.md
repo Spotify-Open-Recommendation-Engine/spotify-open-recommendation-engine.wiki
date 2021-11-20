@@ -10,7 +10,7 @@ IN Progress documenation
   - example: 
 - **Output**: 
   - A playlist id for the playlist genreated 
-  - Playlist object with list of given tracks generated in the user's librabry in Spotify app
+  - Playlist object with list of given tracks generated in the user's librabry in the Spotify app
 
 ## Function: `create_playlist()`
 *Located in `controllers.py`.*
