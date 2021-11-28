@@ -8,6 +8,14 @@ We want to:
 What do we want to test?
 - We want to ensure that our scripts return appropriate responses (in acceptable/expected formats) and handle input errors properly.
 
+---
+# RUNNING UNIT TESTS
+
+At the moment this is only configured to work on the `backend/test-search` branch. That being said:
+- `cd` to the directory root
+- `python -m unittest discover tests`
+  - This command "discovers" test files within the `tests/` directory and runs them.
+
 
 ---
 Scratchpad / reading list
