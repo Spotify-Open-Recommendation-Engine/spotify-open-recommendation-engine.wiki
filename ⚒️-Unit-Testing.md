@@ -13,8 +13,8 @@ What do we want to test?
 
 At the moment this is only configured to work on the `backend/test-search` branch. That being said:
 - `cd` to the directory root
-- `python -m unittest discover tests`
-  - This command "discovers" test files within the `tests/` directory and runs them.
+- `python -m unittest`
+  - This command runs all unittest files within the `tests/` directory.
 
 
 ---
