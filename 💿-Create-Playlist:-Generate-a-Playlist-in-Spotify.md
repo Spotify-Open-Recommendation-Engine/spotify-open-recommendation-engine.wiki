@@ -1,4 +1,3 @@
-IN Progress documenation 
 
 ## Endpoint: `/create_playlist_req`
 *Located in `controllers.py`.*
@@ -7,7 +6,6 @@ IN Progress documenation
 *Given a list of songs, create a playlist of these tracks in the user's spotify library.*
 - **Input**: 
   - `songs` - a list of track ids 
-  - example: 
 - **Output**: 
   - A playlist id for the playlist genreated 
   - Playlist object with list of given tracks generated in the user's librabry in the Spotify app
