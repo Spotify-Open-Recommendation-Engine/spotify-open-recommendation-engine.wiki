@@ -20,7 +20,7 @@
 ## Function: `create_playlist`
 *Located in `/scripts/create_playlist `.*
 
-### Interacting with `search_for()`
+### Interacting with `create_playlist()`
 - This function is called by `create_playlist_req()`, inside `controllers.py` - when the endpoint (`/create_playlist_req`) is hit. If you're running `create_playlist_req()`, you're using `create_playlist()`.
 - This is where Spotify/Spotify API call is made to fetch the user's Spotify account id, create a playlist object, and then add the given list of track ids to the new playlist object.
 - The id of the new playlist 'playlist_id' is returned 
